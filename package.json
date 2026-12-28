@@ -1,0 +1,13 @@
+{
+  "name": "rongawi-ai",
+  "version": "1.0.0",
+  "description": "Discord AI Kerajaan Rongawi",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "openai": "^4.77.0"
+  }
+}
